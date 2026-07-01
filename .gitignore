@@ -1,0 +1,14 @@
+*.ppm
+build/
+bin/
+obj/
+*.pyd
+*.so
+*.dylib
+*.dll
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.vscode/
